@@ -1,0 +1,44 @@
+# =========================
+# LuminDB .gitignore
+# =========================
+
+# ---------- Internal Docs ----------
+docs/GUIDELINES.md
+
+# ---------- Go ----------
+/lumindb
+/lumindb.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+vendor/
+/tmp
+
+# ---------- Frontend ----------
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/*.local
+
+# ---------- Environment ----------
+.env
+.env.local
+.env.*.local
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- OS ----------
+.DS_Store
+Thumbs.db
+
+# ---------- Docker ----------
+docker-compose.override.yml
